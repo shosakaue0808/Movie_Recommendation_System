@@ -1,0 +1,12 @@
+# Runtime dependencies
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+
+# Notebook support
+ipykernel
+
+# Development and testing
+pytest
